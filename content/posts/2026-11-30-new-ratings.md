@@ -7,6 +7,7 @@ description: We re-rated all 10.4 million rated games on Woogles under a new rat
 tags:
   - ratings
   - codecorner
+cover: /images/uploads/stock-crash.jpg
 ---
 If you logged in today and your rating looks… lower, you're not imagining it. On November 30 we switched Woogles to a new rating system, and we re-rated every rated game ever played on the site with it: all 10.4 million of them, going back to 2020.
 
@@ -67,3 +68,5 @@ If you have questions, or something looks wrong with your rating, come find us o
 Happy Woogling!
 
 -César
+
+*Cover photo by [Maxim Hopman](https://unsplash.com/@nampoh) on [Unsplash](https://unsplash.com/photos/fiXLQXAhCfk).*
