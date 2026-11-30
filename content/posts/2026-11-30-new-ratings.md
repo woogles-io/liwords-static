@@ -13,6 +13,9 @@ If you logged in today and your rating looks… lower, you're not imagining it. 
 
 For almost everyone, the number dropped. A lot. Among players with an established rating, the median change was **−773 points**, and 99% of established ratings went down.
 
+![A stock chart crashing, red candle after red candle](/images/uploads/stock-crash.jpg)
+*Artist's rendition of your rating this morning.*
+
 I know that stings. Nobody likes watching their number fall, especially one you worked hard for. So first, the most important part:
 
 ### You didn't get worse
