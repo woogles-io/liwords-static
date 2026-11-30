@@ -69,4 +69,4 @@ Happy Woogling!
 
 -César
 
-*Cover photo by [Maxim Hopman](https://unsplash.com/@nampoh) on [Unsplash](https://unsplash.com/photos/fiXLQXAhCfk).*
+*Cover photo by Maxim Hopman on [Unsplash](https://unsplash.com/photos/fiXLQXAhCfk).*
