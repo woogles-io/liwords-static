@@ -8,6 +8,7 @@ tags:
   - tournament
   - recap
   - over the board
+cover: /images/uploads/dawn2.jpg
 ---
 
 ### Preface
