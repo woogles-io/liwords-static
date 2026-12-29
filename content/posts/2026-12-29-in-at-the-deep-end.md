@@ -8,6 +8,7 @@ tags:
   - tournament
   - recap
   - over the board
+cover: /images/uploads/deep-end-game2.jpg
 ---
 
 ### Preface
