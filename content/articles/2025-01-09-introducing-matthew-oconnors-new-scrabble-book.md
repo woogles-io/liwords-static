@@ -9,6 +9,8 @@ tags:
   - strategy
 cover: /images/uploads/screenshot_20250109_092955.png
 ---
+**Update, December 2026:** Matthew has written a sequel! [Read about the second book](/articles/2026-12-31-matthew-oconnors-second-scrabble-book/).
+
 *Editor's Note: Short and sweet intro from the writer below. Book tackles CSW strategy but its lessons can definitely be applied to NWL and other lexica. It is regularly updated so the live link can be found below.*
 
 Hi everyone, my name is Matthew O’Connor and I wrote this book to help intermediate and advanced players get to the next level. I’m hoping there’s something in here for all levels.
